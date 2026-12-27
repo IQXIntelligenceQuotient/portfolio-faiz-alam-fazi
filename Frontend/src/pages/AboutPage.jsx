@@ -2,13 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { motion, useInView, animate, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SEOHead from "../components/seo/SEOHead.jsx";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Autoplay, A11y } from "swiper/modules";
-import "swiper/css";
-import "swiper/css/navigation";
 import {
-  ChevronLeft,
-  ChevronRight,
   ArrowRight,
   Search,
   Lightbulb,
@@ -70,38 +64,6 @@ const processSteps = [
     title: "Strategy Development",
     desc: "A practical legal roadmap is built around protection, compliance, recovery, dispute handling, or cross-border business growth.",
     icon: Cog,
-  },
-];
-
-const team = [
-  {
-    name: "Faiz Alam Faizi",
-    role: "Corporate, Technology, IP & Cyber Law Practice",
-    image: "/favicon.png",
-  },
-  {
-    name: "Corporate Advisory Team",
-    role: "Business Structuring & Compliance Experts",
-    image:
-      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1200&auto=format&fit=crop",
-  },
-  {
-    name: "Litigation Support Team",
-    role: "Research, Drafting & Case Strategy",
-    image:
-      "https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1200&auto=format&fit=crop",
-  },
-  {
-    name: "Compliance Desk",
-    role: "Corporate, Tax & Documentation Support",
-    image:
-      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1200&auto=format&fit=crop",
-  },
-  {
-    name: "Digital Strategy Team",
-    role: "Online Presence & Brand Systems",
-    image:
-      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1200&auto=format&fit=crop",
   },
 ];
 
@@ -818,118 +780,6 @@ export default function AboutPage() {
         </section>
 
         <section className="px-4 py-20 md:px-6">
-          <div className="mx-auto max-w-6xl">
-            <motion.div
-              variants={sectionVariants}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.3 }}
-              className="text-center"
-            >
-              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-600">
-                Our Team
-              </p>
-              <h2 className="mt-4 text-3xl font-bold md:text-5xl">
-                Meet the people behind the work
-              </h2>
-              <p className="mx-auto mt-5 max-w-3xl text-base leading-8 text-slate-600 md:text-lg">
-                Legal delivery is stronger when strategy, drafting, compliance, and execution work together.
-              </p>
-              <p className="mx-auto mt-5 max-w-3xl rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-sm leading-6 text-slate-600">
-                {PROFESSIONAL_DISCLAIMER}
-              </p>
-            </motion.div>
-
-            <div className="mt-12 flex items-center justify-end gap-3">
-              <button
-                type="button"
-                aria-label="Previous team member"
-                className="team-prev flex h-12 w-12 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition hover:bg-slate-950 hover:text-white"
-              >
-                <ChevronLeft className="h-5 w-5" />
-              </button>
-
-              <button
-                type="button"
-                aria-label="Next team member"
-                className="team-next flex h-12 w-12 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition hover:bg-slate-950 hover:text-white"
-              >
-                <ChevronRight className="h-5 w-5" />
-              </button>
-            </div>
-
-            <div className="group/section relative mt-12">
-              <Swiper
-                modules={[Navigation, Autoplay, A11y]}
-                spaceBetween={24}
-                slidesPerView={1}
-                loop={true}
-                grabCursor={true}
-                autoplay={
-                  reduceMotion
-                    ? false
-                    : {
-                      delay: 4500,
-                      disableOnInteraction: false,
-                      pauseOnMouseEnter: true,
-                    }
-                }
-                navigation={{
-                  nextEl: ".team-next",
-                  prevEl: ".team-prev",
-                }}
-                breakpoints={{
-                  640: { slidesPerView: 2 },
-                  1024: { slidesPerView: 3 },
-                  1280: { slidesPerView: 4 },
-                }}
-                className="w-full"
-              >
-                {team.map((member, index) => (
-                  <SwiperSlide key={`${member.name}-${index}`} className="!h-auto">
-                    <motion.article
-                      variants={fadeUp}
-                      initial="hidden"
-                      whileInView="visible"
-                      viewport={{ once: true, amount: 0.25 }}
-                      custom={index}
-                      className="group relative flex h-full w-full flex-col overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-[0_10px_30px_-15px_rgba(0,0,0,0.1)] transition-all duration-500 hover:shadow-[0_20px_50px_-20px_rgba(253,98,25,0.15)]"
-                    >
-                      <div className="absolute left-0 top-0 z-20 h-1.5 w-0 bg-[#FD6219] transition-all duration-500 group-hover:w-full" />
-
-                      <div className="relative aspect-[4/5] overflow-hidden bg-slate-100">
-                        <img
-                          src={member.image}
-                          alt={`${member.name}, ${member.role}`}
-                          className="h-full w-full object-cover grayscale-[0.2] transition-all duration-700 group-hover:scale-110 group-hover:grayscale-0"
-                          loading="lazy"
-                          width="300"
-                          height="375"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
-                      </div>
-
-                      <div className="flex flex-col p-6 text-center">
-                        <h3 className="text-xl font-black tracking-tight text-slate-900 transition-colors duration-300 group-hover:text-[#FD6219]">
-                          {member.name}
-                        </h3>
-                        <div className="mt-2 flex items-center justify-center gap-2">
-                          <span className="h-px w-3 bg-slate-300 transition-colors group-hover:bg-[#FD6219]" />
-                          <p className="text-xs font-bold uppercase tracking-[0.15em] text-slate-500">
-                            {member.role}
-                          </p>
-                          <span className="h-px w-3 bg-slate-300 transition-colors group-hover:bg-[#FD6219]" />
-                        </div>
-                      </div>
-                    </motion.article>
-                  </SwiperSlide>
-                ))}
-              </Swiper>
-            </div>
-          </div>
-        </section>
-
-        <section className="px-4 pb-20 md:px-6">
           <div className="mx-auto max-w-6xl rounded-[2rem] border border-slate-200 bg-slate-50 p-8 shadow-sm">
             <div className="mb-8 text-center">
               <p className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-600">
