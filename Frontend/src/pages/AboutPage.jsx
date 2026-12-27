@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import SEOHead from "../components/seo/SEOHead.jsx";
 import {
   ArrowRight,
+  ArrowUpRight,
   Search,
   Lightbulb,
   Cog,
@@ -68,10 +69,12 @@ const processSteps = [
 ];
 
 const brands = [
-  "Legal Bridge LLP®",
-  "Elder Care Pakistan",
-  "Click2Print Pvt. Ltd.",
-  "H9CRM",
+  { name: "Legal Bridge LLP®", href: "https://legalbridge.pk/" },
+  { name: "Elder Care Pakistan", href: "https://eldercarepakistan.org/" },
+  { name: "Click2Print Pvt. Ltd.", href: "https://click2print.pk/" },
+  { name: "H9CRM", href: "https://h9crm.com/" },
+  { name: "IQx.world", href: "https://iqx.world/" },
+  { name: "Tralionex.pk", href: "https://tralionex.pk/" },
 ];
 
 const faqs = [
@@ -794,19 +797,19 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="grid gap-4 text-center sm:grid-cols-2 lg:grid-cols-4">
-              {brands.map((brand, index) => (
-                <motion.div
-                  key={brand}
-                  variants={fadeUp}
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, amount: 0.25 }}
-                  custom={index}
-                  className="rounded-2xl border border-slate-200 bg-white px-4 py-6 font-semibold text-slate-700 shadow-sm"
+            <div className="grid gap-4 text-center sm:grid-cols-2 lg:grid-cols-3">
+              {brands.map(({ name, href }) => (
+                <a
+                  key={href}
+                  href={href}
+                  target="_blank"
+                  rel="noopener"
+                  className="group flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-5 font-semibold text-slate-700 shadow-sm transition-colors hover:border-amber-500 hover:text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-700 sm:py-6"
                 >
-                  {brand}
-                </motion.div>
+                  {name}
+                  <ArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0 text-amber-700 group-hover:text-amber-800" />
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
               ))}
             </div>
           </div>
