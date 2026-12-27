@@ -8,6 +8,8 @@
     "build": "vite build && npm run prerender && npm run generate:seo",
     "lint": "eslint .",
     "preview": "vite preview",
+    "build:guide": "node scripts/build-guide.mjs",
+    "preview:guide": "node scripts/preview-guide.mjs",
     "prerender": "node scripts/prerender.mjs",
     "verify:build": "node scripts/verify-build.mjs",
     "generate:sitemap": "node scripts/generate-sitemap.mjs",

@@ -1,0 +1,274 @@
+[
+  [
+    "3",
+    "Unauthorised access to information system or data",
+    "Someone gains access without permission and with dishonest intent. Copying a file is a separate issue.",
+    "A former contractor opens a restricted mailbox. Check when authority ended and who actually used the login.",
+    "Up to 3 months in prison, a fine up to PKR 50,000, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "4",
+    "Unauthorised copying or transmission of data",
+    "A person dishonestly copies, sends or arranges the transfer of data without authority.",
+    "An employee exports a client list. Permission to view records may differ from permission to export them. Check the written scope.",
+    "Up to 6 months in prison, a fine up to PKR 100,000, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "5",
+    "Interference with information system or data",
+    "Dishonestly disrupting or damaging all or part of a system or its data, directly or through another person.",
+    "A shared database disappears after a dispute. Compare deletion logs with scheduled maintenance and possible equipment failure.",
+    "Up to 2 years in prison, a fine up to PKR 500,000, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "6",
+    "Unauthorised access to critical infrastructure information system or data",
+    "Dishonest access without permission concerns a system or data qualifying as critical infrastructure under PECA.",
+    "A restricted utility system records an unexpected login. Establish its statutory status and check for an authorised inspection.",
+    "Up to 3 years in prison, a fine up to PKR 1 million, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "7",
+    "Unauthorised copying or transmission of critical infrastructure data",
+    "Dishonestly copying, sending or arranging transmission of protected critical infrastructure data without authority.",
+    "A supplier retains an export after a project. Identify the data copied and the authority in force when the copy was made.",
+    "Up to 5 years in prison, a fine up to PKR 5 million, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "8",
+    "Interference with critical infrastructure information system or data",
+    "Dishonest disruption or damage affects a critical system or its data, including damage caused indirectly.",
+    "A service outage follows an unauthorised change. Establish critical status and examine engineering records for an independent cause.",
+    "Up to 7 years in prison, a fine up to PKR 10 million, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "9",
+    "Glorification of an offence",
+    "Creating or circulating digital material intended to celebrate terrorism offences, convicted terrorists or activities of proscribed groups or individuals.",
+    "A documentary includes a propaganda clip. The full narration may show reporting or condemnation rather than praise.",
+    "Up to 7 years in prison, a fine up to PKR 10 million, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "10",
+    "Cyber terrorism",
+    "An offence under sections 6–9, or a threat to commit one, must carry a specified purpose such as public intimidation, advancing interfaith, sectarian or ethnic hatred, or furthering proscribed objectives.",
+    "For a threat against public services, establish authorship, the underlying offence and the particular purpose.",
+    "Up to 14 years in prison, a fine up to PKR 50 million, or both.",
+    "Cognisable, non-bailable and non-compoundable under s 43(2)."
+  ],
+  [
+    "11",
+    "Hate speech",
+    "Preparing or sharing electronic material that promotes, or is likely to promote, interfaith, sectarian or racial hatred.",
+    "For a disputed speech excerpt, check the original language, surrounding remarks and likely effect on listeners.",
+    "Up to 7 years in prison, a fine, or both. The section gives no numerical fine ceiling.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "12",
+    "Recruitment, funding and planning of terrorism",
+    "Digital material solicits or encourages funding for terrorism, recruits people for terrorism or plans terrorist activity.",
+    "A fundraising appeal is disputed. Verify its purpose, intended beneficiaries and the sender’s involvement.",
+    "Up to 7 years in prison, a fine, or both. The section gives no numerical fine ceiling.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "13",
+    "Electronic forgery",
+    "Using or changing digital records to produce false data intended to pass as authentic for legal purposes, with a prohibited aim such as fraud or inducing a transfer.",
+    "A fabricated payment receipt prompts delivery. Compare bank records and the original file to distinguish deception from a clerical mistake.",
+    "Up to 3 years in prison, a fine up to PKR 250,000, or both. For critical infrastructure, up to 7 years, PKR 5 million, or both.",
+    "Cognisable, non-bailable and non-compoundable under s 43(2)."
+  ],
+  [
+    "14",
+    "Electronic fraud",
+    "Use of a system, device or data, inducement or deception for wrongful gain must be likely to cause harm.",
+    "An online vendor takes a deposit and disappears. Examine the original representations and delivery attempts before inferring fraudulent intent.",
+    "Up to 2 years in prison, a fine up to PKR 10 million, or both.",
+    "Cognisable, non-bailable and non-compoundable under s 43(2)."
+  ],
+  [
+    "15",
+    "Making, obtaining, or supplying device for use in offence",
+    "Making, adapting, importing, exporting or supplying a device, system or data with intent or belief that its primary use will be committing or assisting a PECA offence.",
+    "For software supplied to a client, check legitimate uses, contracts and communications about the expected purpose.",
+    "Up to 6 months in prison, a fine up to PKR 50,000, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "16",
+    "Unauthorised use of identity information",
+    "Obtaining, holding, selling, transmitting or using another person’s identity information without permission.",
+    "A CNIC copy provided for employment appears in an unrelated application. Trace the submission and limits of consent. Subsection (2) provides a route to seek protective measures.",
+    "Up to 3 years in prison, a fine up to PKR 5 million, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "17",
+    "Unauthorised issuance of SIM cards",
+    "Selling or providing a SIM or comparable authentication module without subscriber verification in the manner approved by the Pakistan Telecommunication Authority.",
+    "For a disputed SIM registration, examine the retailer’s verification record and the procedure required at that time.",
+    "Up to 3 years in prison, a fine up to PKR 500,000, or both.",
+    "Bailable and compoundable. Normally non-cognisable, but cognisable on a written complaint by the Authority under s 43(1)."
+  ],
+  [
+    "18",
+    "Tampering with communication equipment",
+    "Unlawfully or without permission changing a unique device identifier and then using or marketing the altered equipment for communications.",
+    "A handset has a changed identifier. Check repair records and who made the change and marketed or used it.",
+    "Up to 3 years in prison, a fine up to PKR 1 million, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "19",
+    "Unauthorised interception",
+    "Dishonest technical interception without authority of private transmissions or data-bearing electromagnetic emissions from a system.",
+    "A private call is intercepted. Identify the method, any lawful authority and whether the communication was open to the public.",
+    "Up to 2 years in prison, a fine up to PKR 500,000, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "20",
+    "Offences against dignity of a natural person",
+    "Intentional public electronic communication of a known falsehood that intimidates a person or harms privacy. The statutory text also mentions reputation. The Islamabad High Court struck down the reputation limb and its punishment in PFUJ, W.P. 666/2022, order (f).",
+    "For a disputed post, check knowledge of falsity, audience, the licensed broadcast exception and binding precedent in the forum. Verify any later appellate orders.",
+    "For applicable conduct, up to 3 years in prison, a fine up to PKR 1 million, or both.",
+    "Cognisable, non-bailable and non-compoundable under s 43(2)."
+  ],
+  [
+    "21",
+    "Offences against modesty of a natural person and minor",
+    "Intentional public electronic display or transmission involving sexual imagery, threats or inducement for purposes including revenge, harm, hatred or blackmail.",
+    "A manipulated image is posted as retaliation. Verify authorship, purpose and age without circulating the image.",
+    "Up to 5 years in prison, a fine up to PKR 5 million, or both. For a minor, up to 7 years and a fine up to PKR 5 million. A qualifying repeat conviction involving a minor carries 10 years and a fine.",
+    "Cognisable, non-bailable and non-compoundable under s 43(2)."
+  ],
+  [
+    "22",
+    "Child sexual abuse material",
+    "Intentional production, distribution, procurement or possession without lawful justification of prohibited digital material. The provision also covers realistic depictions and identification of a minor.",
+    "If a file arrives unsolicited, report the account without copying the material. Intent and control over the file matter.",
+    "Up to 20 years and a fine of at least PKR 1 million. The amended text also references 14 years with unclear minimum wording.",
+    "Cognisable, non-bailable and non-compoundable under s 43(2)."
+  ],
+  [
+    "22A",
+    "Online grooming, solicitation and cyber enticement",
+    "Intentionally building or attempting to build trust with a child through electronic communication for sexual abuse or prohibited sexual content.",
+    "A stranger seeks secrecy in private chats. Review the conversation as a whole for evidence of purpose.",
+    "5–10 years and a fine of PKR 500,000–10 million.",
+    "Section 43(2) expressly lists this as cognisable, non-bailable and non-compoundable, but s 43(1) omits it from the exceptions. Check the applicable ruling."
+  ],
+  [
+    "22B",
+    "Commercial sexual exploitation of children",
+    "Direct or indirect involvement in digitally facilitated sexual exploitation of a minor for payment in money or kind, subject to section 8.",
+    "A booking and payment raise safeguarding concerns. Investigators must establish the purpose and each participant’s role.",
+    "14–20 years and a fine of at least PKR 1 million.",
+    "Section 43(2) expressly lists this as cognisable, non-bailable and non-compoundable, but s 43(1) omits it from the exceptions. Check the applicable ruling."
+  ],
+  [
+    "22C",
+    "Use of information system for kidnapping, abduction or trafficking of minor",
+    "Direct or indirect electronic contact with a child intended to facilitate kidnapping, abduction or trafficking for sexual abuse or exploitation.",
+    "An adult arranges a secret journey. Establish control of the account and the reason for the proposed travel.",
+    "14–20 years and a fine of at least PKR 1 million.",
+    "Section 43(2) expressly lists this as cognisable, non-bailable and non-compoundable, but s 43(1) omits it from the exceptions. Check the applicable ruling."
+  ],
+  [
+    "23",
+    "Malicious code",
+    "Wilfully writing, offering or distributing harmful code without authorisation, intending harm and causing specified consequences such as alteration, theft or loss.",
+    "After a ransomware incident, forensic evidence must connect the code to the damage and identify the responsible person.",
+    "Up to 2 years in prison, a fine up to PKR 1 million, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "24",
+    "Cyberstalking",
+    "Intent to coerce, intimidate or harass accompanies repeated unwanted contact, monitoring, distressing surveillance or harmful non-consensual sharing of images taken by the offender.",
+    "For repeated messages, preserve the refusal and subsequent contacts. Other branches of the section have different requirements.",
+    "Up to 3 years in prison, a fine up to PKR 1 million, or both. For a minor, up to 5 years, PKR 10 million, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "24A",
+    "Cyberbullying",
+    "Social media messages, images or videos are sent or posted to harass, threaten or target another person. The penalty clause specifically concerns child cyberbullying.",
+    "In a school group chat, examine who posted the messages, the age of the target and the full context.",
+    "For child cyberbullying, 1–5 years and a fine of PKR 100,000–500,000. Check the applicable provision separately for adults.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "25",
+    "Spamming",
+    "Intentionally sending harmful, deceptive, illegal or unsolicited information without permission, or causing it to appear for wrongful gain. Direct marketing requires an unsubscribe option.",
+    "A retailer keeps sending promotions. Check consent, opt-out facilities and earlier violations.",
+    "Harmful, fraudulent, misleading or illegal content carries up to 3 months, a PKR 50,000–5 million fine, or both. Unsolicited messages or opt-out violations carry fines up to PKR 50,000 initially, then PKR 50,000–1 million.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "26",
+    "Spoofing",
+    "A person dishonestly creates a website or sends information using a false source intended to appear authentic.",
+    "A message appears to come from a bank. Verify sender records and who controlled the source. An obvious parody may lack deceptive intent.",
+    "Up to 3 years in prison, a fine up to PKR 500,000, or both.",
+    "Non-cognisable, bailable and compoundable under s 43(1)."
+  ],
+  [
+    "26A",
+    "Punishment for false and fake information",
+    "Intentional electronic dissemination, public display or transmission of information known or reasonably believed to be false and likely to cause public fear, panic, disorder or unrest.",
+    "For a fabricated evacuation alert, check what the sender knew, the audience and likely public effect.",
+    "Up to 3 years in prison, a fine up to PKR 2 million, or both.",
+    "Cognisable, non-bailable and non-compoundable under s 43(2)."
+  ],
+  [
+    "27",
+    "Legal recognition of electronic offences",
+    "An offence remains legally recognisable when committed digitally. References to property in offence provisions include systems and data.",
+    "For a digital property allegation, test every element of the underlying offence.",
+    "No separate penalty.",
+    "Apply the classification of the underlying offence."
+  ],
+  [
+    "28",
+    "Application of the Pakistan Penal Code, 1860",
+    "Penal Code provisions apply to PECA offences only to the extent compatible with the Act.",
+    "Where fraud and cheating are alleged together, examine the separate elements and any inconsistency.",
+    "No separate penalty.",
+    "Apply the classification of the underlying offence."
+  ],
+  [
+    "29",
+    "Investigation agency",
+    "PECA assigns inquiries, investigations and prosecution of its offences to the National Cyber Crime Investigation Agency.",
+    "Verify a purported notice through official channels and check the officer’s authority under section 30.",
+    "No separate penalty.",
+    "Apply the classification of the underlying offence."
+  ],
+  [
+    "43",
+    "Classification of offences",
+    "Subsection (1) sets the general rule. Subsection (2) lists exceptions including abetment. Sections 22A–22C appear only in the latter list.",
+    "Check every charge separately. Non-bailable means bail requires a judicial decision. A private settlement cannot itself dispose of a non-compoundable charge.",
+    "No separate penalty.",
+    "Apply the classification of the underlying offence."
+  ],
+  [
+    "44",
+    "Cognisance and trial of offences",
+    "The federal government designates presiding officers in consultation with the relevant High Court Chief Justice. Compatible criminal procedure and evidence rules apply.",
+    "Before a hearing, check court designation, territorial jurisdiction and current juvenile justice legislation if the accused is a minor.",
+    "No separate penalty.",
+    "Apply the classification of the underlying offence."
+  ]
+]

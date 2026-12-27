@@ -1,3 +1,5 @@
+import { isGuide, guidePath } from './components/CybercrimeGuide/registry.js';
+import { useLocation } from 'react-router-dom';
 import { siteBase } from './utils/deployment.js';
 import Services from "./pages/Services.jsx";
 import SEOHead from "./components/seo/SEOHead.jsx";
@@ -43,6 +45,19 @@ const ContactAdmin = lazy(()=> import("./Admin/Contacts.jsx"));
 
 
 
+const CybercrimeGuide = import.meta.env.GUIDE_ENABLED
+  ? lazy(() => import('./components/CybercrimeGuide/CybercrimeGuide.jsx'))
+  : null;
+
+function StandardExtras({ children }) {
+  const { pathname } = useLocation();
+  return isGuide(pathname) ? null : children;
+}
+
+function GuideRoute({ Page }) {
+  return isGuide(useLocation().pathname) ? <Page /> : <BlogPost />;
+}
+
 function PageLoader() {
   return (
     <div
@@ -55,7 +70,7 @@ function PageLoader() {
   );
 }
 
-export default function App({ url }) {
+export default function App({ url, ListPage = BlogList, GuidePage = CybercrimeGuide }) {
   const Router = url ? StaticRouter : BrowserRouter;
   return (
     <Router basename={siteBase} location={url}>
@@ -67,7 +82,7 @@ export default function App({ url }) {
       </a>
       <Navbar />
       <ScrollToTop />
-      <StickyActions />
+      <StandardExtras><StickyActions /></StandardExtras>
       <main id="main-content">
         <Suspense fallback={<PageLoader />}>
           <Routes>
@@ -92,7 +107,8 @@ export default function App({ url }) {
             <Route path="/nadra_consultancy" element={<NadraConsultancy />} />
             <Route path="/insurance_consultancy" element={<Insurance_Consultancy />} />
             <Route path="/visit_visa_consultation" element={<Visit_Visa_Consultation />} />
-            <Route path="/blogs" element={<BlogList />} />
+            <Route path="/blogs" element={<ListPage />} />
+            {CybercrimeGuide && <Route path={guidePath} element={<GuideRoute Page={GuidePage} />} />}
             <Route path="/blogs/:slug" element={<BlogPost />} />
             <Route path="/reviews" element={<Reviews />} />
             <Route path="/about-faiz-alam-faizi" element={<AboutFaizAlamFaizi />} />
@@ -108,12 +124,12 @@ export default function App({ url }) {
           </Routes>
         </Suspense>
       </main>
-      <section className="mx-auto w-full max-w-5xl px-6 py-12" aria-label="Consultation questions">
+      <StandardExtras><section className="mx-auto w-full max-w-5xl px-6 py-12" aria-label="Consultation questions">
         <h2 className="text-2xl font-bold">Planning a consultation</h2>
         <p className="my-4">Legal Bridge LLP® coordinates legal and business advisory support from Lahore for clients in Pakistan and overseas. Review the relevant service and contact the team to discuss your documents and engagement scope.</p>
         <details className="py-3"><summary>How can I request a consultation?</summary><p>Use the <a href="/contact">contact page</a> to describe your matter, location and preferred contact details. Consultation allocation depends on availability, conflict checks and document review.</p></details>
         <details className="py-3"><summary>Can overseas clients request support?</summary><p>Yes. Overseas clients can contact the team about Pakistan-related matters. The team confirms the applicable forum, documents and written engagement scope before work proceeds.</p></details>
-      </section>
+      </section></StandardExtras>
       <Footer />
     </Router>
   );

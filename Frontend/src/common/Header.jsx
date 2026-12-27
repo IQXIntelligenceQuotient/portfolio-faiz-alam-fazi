@@ -2,6 +2,7 @@ import { useEffect, useState, useCallback, memo } from 'react';
 import { Link, NavLink,useLocation, useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import PublicNavbarDesktop from './public_navbar_desktop';
+import { assetRoot, isGuide } from '../components/CybercrimeGuide/registry.js';
 import PublicNavbarMobile from './Public_Navbar_Mobile';
 import AdminNavbarDesktop from './admin_navbar_desktop';
 import AdminNavbarMobile from './admin_Navbar_Mobile';
@@ -104,7 +105,7 @@ const handleLogout = () => {
               aria-label="Faiz Alam Faizi — Home"
             >
               <img
-                src="/faiz-alam-faizi-logo1.webp" 
+                src={isGuide(location.pathname) ? assetRoot + 'logo.webp' : '/faiz-alam-faizi-logo1.webp'}
                 alt="Faiz Alam Faizi"
                 className="h-19 w-auto object-contain"
                 width="190"

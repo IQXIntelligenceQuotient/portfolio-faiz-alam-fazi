@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import { assetRoot, isGuide } from "../components/CybercrimeGuide/registry.js";
 import {
   Phone,
   Mail,
@@ -41,6 +42,7 @@ const socials = [
 ];
 
 export default function Footer() {
+  const guidePage = isGuide(useLocation().pathname);
   const [subEmail, setSubEmail] = useState("");
   const [subStatus, setSubStatus] = useState(null); // null | 'loading' | 'success' | 'error'
   const [subMessage, setSubMessage] = useState("");
@@ -88,7 +90,7 @@ export default function Footer() {
             <div className="space-y-6">
               <Link to="/" className="inline-block">
                 <img
-                  src="/faiz-alam-faizi-logo1.webp"
+                  src={guidePage ? assetRoot + 'logo.webp' : '/faiz-alam-faizi-logo1.webp'}
                   alt="Faiz Alam Faizi, Corporate, Technology, IP & Cyber Law Practice"
                   className="h-14 sm:h-20 w-auto object-contain"
                   width="160"

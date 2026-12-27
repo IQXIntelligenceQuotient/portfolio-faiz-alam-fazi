@@ -13,6 +13,7 @@ export default function SEOHead({
   keywords,
   canonical,
   ogImage,
+  author = 'Legal Bridge LLP®',
   ogType = 'website',
   noindex = false,
   schema,
@@ -37,7 +38,7 @@ export default function SEOHead({
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
       <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
-      <meta name="author" content="Legal Bridge LLP®" />
+      <meta name="author" content={author} />
       <meta name="geo.region" content="PK" />
       <meta name="geo.placename" content="Lahore, Pakistan" />
       <meta name="geo.position" content="31.5204;74.3587" />
@@ -102,7 +103,7 @@ export default function SEOHead({
           ))
         : schema && (
             <script type="application/ld+json">
-              {JSON.stringify(schema, null, 0)}
+              {JSON.stringify(schema, null, 0).replaceAll('<', '\\u003c')}
             </script>
           )
       }

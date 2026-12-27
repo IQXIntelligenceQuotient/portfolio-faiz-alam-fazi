@@ -1,4 +1,4 @@
-import { initialPost } from '../../utils/ssgData.js';
+import { initialPost, initialPosts } from '../../utils/ssgData.js';
 import { useState, useEffect, useMemo } from "react";
 import { useParams, Link } from "react-router-dom";
 import SEOHead from "../../components/seo/SEOHead";
@@ -146,6 +146,12 @@ export default function BlogPost() {
     // Reset content when navigating between article slugs.
     setBlog(snapshot);
     setError(null);
+    if (import.meta.env.GUIDE_PREVIEW && snapshot?.content) {
+      setLoading(false);
+      setRelatedBlogs(initialPosts().filter(post => post.id !== snapshot.id &&
+        post.category_id === snapshot.category_id && post.status === 'published').slice(0, 3));
+      return;
+    }
     const fetchBlog = async () => {
       try {
         setLoading(!snapshot);

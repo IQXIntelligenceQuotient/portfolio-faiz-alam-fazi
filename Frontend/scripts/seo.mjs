@@ -3,7 +3,10 @@ import { siteUrl as origin, siteBase } from './deployment-config.mjs';
 const routes=JSON.parse(await fs.readFile('dist/routes.json','utf8'));
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 export async function generate(kind) {
- const write=async(name,text)=>{await fs.writeFile(`public/${name}`,text);await fs.writeFile(`dist/${name}`,text);};
+ const write=async(name,text)=>{
+   if (process.env.CYBERCRIME_PREVIEW !== '1') await fs.writeFile(`public/${name}`,text);
+   await fs.writeFile(`dist/${name}`,text);
+ };
  const date=new Date().toISOString().slice(0,10);
  if(kind==='sitemap') {
   await write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.map(p=>`<url><loc>${origin}${p}</loc><lastmod>${date}</lastmod><changefreq>weekly</changefreq><priority>${p==='/'?'1.0':'0.8'}</priority></url>`).join('')}</urlset>`);

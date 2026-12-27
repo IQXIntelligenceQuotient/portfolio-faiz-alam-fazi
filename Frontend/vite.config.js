@@ -4,9 +4,28 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
+import fs from 'node:fs';
+import process from 'node:process';
+import guide from './src/components/CybercrimeGuide/guide.json' with { type: 'json' };
+
+// Compute once per build without adding the full guide to the listing bundle.
+const guidePreview = process.env.CYBERCRIME_PREVIEW === '1';
+const guideText = ['chapters', 'sections', 'faq', 'support'].map(name =>
+  JSON.parse(fs.readFileSync(new URL('./src/components/CybercrimeGuide/data/' + name + '.json', import.meta.url), 'utf8'))
+);
+function words(value) {
+  if (typeof value === 'string') return /^https?:|^#/.test(value) ? 0 : value.trim().split(/\s+/).length;
+  return Object.values(value).reduce((total, item) => total + words(item), 0);
+}
+
 export default defineConfig({
     base: siteBase,
-  define: { "import.meta.env.VITE_PUBLIC_SITE_URL": JSON.stringify(siteUrl) },
+  define: {
+    "import.meta.env.VITE_PUBLIC_SITE_URL": JSON.stringify(siteUrl),
+    "import.meta.env.GUIDE_PREVIEW": guidePreview,
+    "import.meta.env.GUIDE_ENABLED": guidePreview || guide.approved,
+    "import.meta.env.GUIDE_WORDS": words(guideText),
+  },
   plugins: [react({ babel: { plugins: [[deploymentUrls, { siteUrl }]] } }), tailwindcss()],
   build: {
     cssCodeSplit: true,

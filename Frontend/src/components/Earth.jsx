@@ -45,6 +45,16 @@ const EarthCoverage = ({
       window.loadAmCharts();
     }
 
+    // Direct guide visits skip the home globe. Load its dependencies on navigation home.
+    if (!window.am5 && !document.querySelector('script[src^="https://cdn.amcharts.com/lib/5/"]')) {
+      for (const file of ['index', 'map', 'geodata/worldLow', 'themes/Animated']) {
+        const script = document.createElement('script');
+        script.async = false;
+        script.src = 'https://cdn.amcharts.com/lib/5/' + file + '.js';
+        document.head.appendChild(script);
+      }
+    }
+
     // Check if scripts are loaded, retry until they are
     const checkScripts = () => {
       if (window.am5 && window.am5map && window.am5geodata_worldLow && window.am5themes_Animated) {

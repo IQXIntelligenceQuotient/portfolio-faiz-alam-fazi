@@ -1,0 +1,278 @@
+{
+  "overview": {
+    "label": "The overview",
+    "title": "What is cybercrime in Pakistan?",
+    "paragraphs": [
+      "Cybercrime is conduct punishable by law that targets a digital system or uses technology to commit an offence. In Pakistan, the Prevention of Electronic Crimes Act 2016 (PECA) covers conduct from dishonest access to electronic fraud. The National Cyber Crime Investigation Agency (NCCIA) investigates PECA offences. Preserve relevant records and report suspected crime through official channels."
+    ]
+  },
+  "directory": {
+    "label": "Chapter directory",
+    "title": "Explore 12 types of cybercrime",
+    "paragraphs": [
+      "An urgent request from a relative. A supplier’s new account number. A child suddenly afraid to open a game. Start with what you noticed. These categories overlap and the examples are fictional."
+    ]
+  },
+  "cases": {
+    "label": "Case finder",
+    "title": "Compare similar incidents",
+    "paragraphs": [
+      "A useful starting point is the first fact you can verify. Choose a scenario to see how an investigator might test it."
+    ]
+  },
+  "law": {
+    "label": "Legal reference",
+    "title": "PECA section explorer",
+    "paragraphs": [
+      "Read the Prevention of Electronic Crimes Act 2016 alongside its amendments, including those of 2023 and 2025. These plain-English headings summarise the provisions. Sentencing limits are not predictions. Select a section to see the elements, a fact to check and the procedural position.",
+      "Section 43 governs classification. Non-bailable means bail requires a judicial decision. Compoundability concerns whether an offence can be lawfully settled. Cognisability concerns investigation and arrest powers, subject to applicable safeguards. Check every charge in a mixed case."
+    ]
+  },
+  "framework": {
+    "label": "Related laws",
+    "title": "Which other laws might apply?",
+    "paragraphs": [
+      "A single payment dispute can raise separate criminal, contractual and regulatory questions. Establish the promised service, the representation that induced payment and what the recipient knew at the time. A missed delivery alone cannot answer all three."
+    ],
+    "items": [
+      [
+        "Speech, privacy and fair trial",
+        "Read constitutional protections for dignity, fair trial, expression and access to information together. In PFUJ v President of Pakistan, the Islamabad High Court addressed the reputation limb of section 20. Check the judgment, any appeal and the applicable forum before relying on the printed text alone. Civil defamation remedies require separate assessment."
+      ],
+      [
+        "Criminal conduct and procedure",
+        "PECA sections 27 and 28 connect electronic conduct with other offences. Consider the Pakistan Penal Code 1860 for cheating, extortion and intimidation, and the Code of Criminal Procedure 1898 alongside PECA’s special procedures. The Anti-Terrorism Act 1997 requires a separate examination of its own elements."
+      ],
+      [
+        "Digital documents and proof",
+        "The Electronic Transactions Ordinance 2002 concerns electronic records and signatures. Under the Qanun-e-Shahadat Order 1984, Article 164 addresses evidence made available through modern devices. Recognition of a digital record leaves authorship, completeness and reliability open to examination."
+      ],
+      [
+        "Payments and business risk",
+        "Check the Payment Systems and Electronic Fund Transfers Act 2007 for relevant payment disputes. Suspected proceeds of crime may engage the Anti-Money Laundering Act 2010. The Pakistan Telecommunication (Re-organisation) Act 1996, Copyright Ordinance 1962 and Trade Marks Ordinance 2001 address distinct telecom, content and branding issues."
+      ]
+    ]
+  },
+  "help": {
+    "label": "Immediate support",
+    "title": "What happened?",
+    "paragraphs": [
+      "If someone is in immediate physical danger, call Police on 15. For cybercrime reporting, call NCCIA on 1799 or use its official complaint portal. This guide does not receive complaints."
+    ]
+  },
+  "evidence": {
+    "label": "Printable checklist",
+    "title": "Preserve the evidence",
+    "paragraphs": [
+      "A cropped screenshot may show the words while hiding the sender, date or a later correction. Preserve the original where lawful. If you must change a password or freeze a payment, take the protective step first and record what you did.",
+      "Metadata can help establish when a file was created or transferred. Forwarding may change it. A chain of custody records each transfer and the conditions of storage. If authenticity matters, an authorised examiner can document the acquisition and check file integrity. Do not open suspicious attachments to investigate them yourself.",
+      "Never copy child sexual abuse material. Ask investigators how to proceed. Checklist selections stay in this tab and reset on reload."
+    ]
+  },
+  "rights": {
+    "label": "Procedural safeguards",
+    "title": "Responding to an NCCIA inquiry",
+    "paragraphs": [
+      "An allegation is not a conviction. A notice may seek information from a witness, a business or a person under investigation. Establish the capacity in which you are being asked to attend before preparing your response.",
+      "Verify the reference independently and consult counsel promptly. Note deadlines and obtain written clarification of anything unclear. Preserve material that supports your account as well as records that may be disputed. Never delete evidence, instruct colleagues to change their accounts or ignore lawful directions.",
+      "If devices are being examined, ask to see the legal authority and its scope. Record the officer’s details and request a list of items taken. Raise confidential or privileged material through counsel without obstructing a lawful search. Sections 33–36 address warrants, seizure powers and handling of seized information.",
+      "For a disputed login, consider device allocation, shared access, timing and permissions. A fair trial requires an opportunity to challenge unreliable evidence. Counsel can assess the allegations, applicable bail route and response to a false complaint on the actual record."
+    ]
+  },
+  "safety": {
+    "label": "Prevention",
+    "title": "A five-minute safety review",
+    "paragraphs": [
+      "Choose the checklist closest to your circumstances. An unchecked item is a useful conversation starter. Completion does not certify compliance."
+    ]
+  },
+  "faq": {
+    "label": "30 practical answers",
+    "title": "Frequently asked questions",
+    "paragraphs": [
+      "Choose a question to read the answer and its supporting source."
+    ]
+  },
+  "sources": {
+    "label": "Further reading",
+    "title": "Sources & legal references",
+    "paragraphs": [
+      "The statutory summaries use the consolidated Pakistan Code text. Consult the Gazette, current rules and binding judgments for the relevant date and jurisdiction. The court order below is a reproduced copy."
+    ]
+  },
+  "author": {
+    "label": "About the author",
+    "title": "Faiz Alam Faizi",
+    "paragraphs": [
+      "Founder & Managing Director, Legal Bridge LLP®",
+      "Based in Lahore, Faiz Alam Faizi works on cybercrime, digital rights and technology law in Pakistan. His practice includes corporate advisory, intellectual property, electronic evidence and cross-border matters for businesses and software houses."
+    ]
+  },
+  "checklists": {
+    "bpo": {
+      "title": "Before the first call",
+      "items": [
+        "Can we identify the client and its authority to make this offer?",
+        "Have we documented consent, lead sources and opt-outs?",
+        "Have we checked local and destination requirements?",
+        "Do scripts, caller ID and payment accounts match the approved client?",
+        "Can an agent flag a questionable instruction safely?"
+      ]
+    },
+    "record": {
+      "title": "My incident record",
+      "items": [
+        "I have addressed urgent safety and financial risks.",
+        "I have kept lawful original messages, email headers and attachments.",
+        "I recorded usernames, profile links, dates, times and time zones.",
+        "I kept transaction IDs, receipts and provider references.",
+        "I separated observations from assumptions in a timeline.",
+        "I recorded who handled each item, when, why and where it went.",
+        "I protected the originals and used separate copies for redaction.",
+        "I secured affected accounts and saved official complaint references."
+      ]
+    },
+    "recovery": {
+      "title": "Individuals and account recovery",
+      "items": [
+        "Protect my recovery email with multifactor authentication.",
+        "Review connected devices and remove expired sessions.",
+        "Store recovery codes securely away from my phone.",
+        "Verify payment requests by calling a known contact."
+      ]
+    },
+    "child": {
+      "title": "Parents and carers",
+      "items": [
+        "Choose two trusted people a child can contact.",
+        "Practise declining a private meeting or request for photos.",
+        "Review game chat and location settings together.",
+        "Agree that asking for help will never result in blame."
+      ]
+    },
+    "incident": {
+      "title": "Business incident response",
+      "items": [
+        "Identify who can isolate affected equipment safely.",
+        "Keep offline contacts and tested recovery copies.",
+        "Review access to client exports and vendor accounts.",
+        "Document who evaluates reporting duties and preserves logs."
+      ]
+    },
+    "tech": {
+      "title": "Software houses and BPOs",
+      "items": [
+        "Verify clients, subcontractors and authorised instructions.",
+        "Record data retention periods and secure deletion procedures.",
+        "Confirm confidentiality terms, permissions and access reviews.",
+        "Test an escalation process that protects callers and staff."
+      ]
+    }
+  },
+  "responses": [
+    [
+      "Money has left my account",
+      "Call the bank or wallet provider immediately using the number on your card or in its genuine app. Ask about blocking access, tracing the transaction and initiating a dispute. Keep the reference and record when you first gave notice. Recovery is uncertain.",
+      "#ch1"
+    ],
+    [
+      "Someone is blackmailing me",
+      "Reach a safe place and involve someone you trust. Do not pay or provide further material. Preserve the threat where safe, report the account and consider platform removal. If a meeting is threatened, prioritise physical safety.",
+      "#ch2"
+    ],
+    [
+      "My WhatsApp has been taken over",
+      "Use the genuine app to recover your number. Check linked devices, sign out unfamiliar sessions and enable two-step verification. Tell contacts through a separate channel to disregard payment requests. Ask the operator for help if the SIM has lost service.",
+      "#ch3"
+    ],
+    [
+      "My identity is being used",
+      "Notify affected providers through independent contact details. Ask them to flag the disputed account and retain the complaint number. Avoid sending another copy of your CNIC to the suspected impersonator.",
+      "#ch4"
+    ],
+    [
+      "Private images have been shared",
+      "Record where the post appeared and who sent it without redistributing it. Use the platform’s intimate-image reporting process. Seek advice about removal and preservation. Avoid engaging with strangers offering paid recovery.",
+      "#ch2"
+    ],
+    [
+      "A child may be at risk",
+      "Keep the child safe and listen without blame. Contact police on 15 for imminent danger. Report the account details to NCCIA and the platform. Do not create or circulate copies of abuse material.",
+      "#ch11"
+    ],
+    [
+      "Business data is missing",
+      "Activate the incident team and designate a decision-maker. Contain the exposure, preserve records, identify affected services and confirm notification duties. Restore only after the responsible team has assessed safety.",
+      "#ch10"
+    ],
+    [
+      "I received an inquiry notice",
+      "Check the issuing office through the official directory. Record the reference, date of service, attendance requirements and deadline. Keep the envelope and complete notice. Seek prompt advice about compliance.",
+      "#rights"
+    ],
+    [
+      "Our business faces an investigation",
+      "Nominate a representative, preserve relevant records and suspend routine destruction for the affected material. Identify conflicts of interest and obtain advice on the scope of lawful requests. Keep an inventory of documents supplied.",
+      "#rights"
+    ]
+  ],
+  "recordings": [
+    "Original — Check the device, source and time. A genuine voice can still make a false claim.",
+    "Edited — Ask whether a missing sentence changes the meaning.",
+    "Synthetic — Seek independent corroboration. A detection score alone cannot prove who created the clip."
+  ],
+  "links": [
+    [
+      "Pakistan Code · PECA 2016, consolidated text",
+      "https://pakistancode.gov.pk/pdffiles/administrator6a061efe0ed5bd153fa8b79b8eb4cba7.pdf"
+    ],
+    [
+      "Gazette · Act XXXVII of 2023",
+      "https://na.gov.pk/uploads/documents/64f840c325916_768.pdf"
+    ],
+    [
+      "Gazette · Act II of 2025",
+      "https://www.na.gov.pk/uploads/documents/679b243193585_457.pdf"
+    ],
+    [
+      "Islamabad High Court · PFUJ v President of Pakistan, W.P. 666/2022, order (f)",
+      "https://digitalrightsmonitor.pk/wp-content/uploads/2022/04/PFUJ-v-The-President-of-Pakistan-etc-WP-No-666-of-2022.pdf#page=3"
+    ],
+    [
+      "Islamabad High Court · official PFUJ order, paragraph (f)",
+      "https://mis.ihc.gov.pk/attachments/judgements/141387/1/PFUJ_v_The_President_of_Pakistan_etc_WP_No_666_of_2022_637850262052398997.pdf#page=3"
+    ],
+    [
+      "NCCIA · complaint portal",
+      "https://complaint.nccia.gov.pk/"
+    ],
+    [
+      "NCCIA · emergency support",
+      "https://nccia.gov.pk/emergency.html"
+    ],
+    [
+      "Pakistan Code · federal legislation",
+      "https://pakistancode.gov.pk/"
+    ],
+    [
+      "National Assembly · Constitution",
+      "https://na.gov.pk/en/downloads.php"
+    ],
+    [
+      "State Bank of Pakistan",
+      "https://www.sbp.org.pk/"
+    ],
+    [
+      "Punjab Police · emergency helplines",
+      "https://www.punjabpolice.gov.pk/emergency_help"
+    ],
+    [
+      "State Bank · digital banking fraud",
+      "https://www.sbp.org.pk/circulars/bc-cpd-circular-no-02-of-2021"
+    ],
+    [
+      "PSEB · legal VoIP for call centres",
+      "https://techdestination.com/pseb/legalized-voip-for-call-centers/"
+    ]
+  ]
+}

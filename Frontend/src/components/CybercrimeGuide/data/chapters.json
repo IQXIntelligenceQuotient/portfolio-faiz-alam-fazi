@@ -1,0 +1,284 @@
+[
+  {
+    "name": "Financial & online fraud",
+    "caption": "When a familiar voice asks for money",
+    "sections": [
+      "14",
+      "13",
+      "26",
+      "16"
+    ],
+    "audience": [
+      "Everyone",
+      "Businesses",
+      "Financial institutions",
+      "Overseas Pakistanis"
+    ],
+    "intro": "A payment instruction can look genuine even when the account receiving the money has changed. Check the destination independently. A payment screenshot proves very little about what your own account has received.",
+    "types": "Look for phishing emails, misleading SMS links (smishing), calls seeking an OTP (vishing), ATM skimming, cloned cards and QR codes that open a payment request. Easypaisa and JazzCash users can also encounter fake receipts. Other approaches include fake shops, loan apps demanding fees, job and visa offers, prizes, charity appeals and matrimonial requests. A crypto or forex promoter may use new deposits to pay earlier participants in a Ponzi scheme or reward recruitment in a pyramid scheme.",
+    "case": "A Lahore importer receives a revised invoice in a genuine email thread. The supplier later denies changing banks. Compare both invoices, the full message headers and the beneficiary records. They may help distinguish a dishonest diversion from an accounting error. Ask the bank about a recall and counsel about recovery if the recipient is disputed.",
+    "sign": "A new account paired with a tight deadline, or anyone asking you to read out a security code.",
+    "act": "Call the bank or wallet using its official channel immediately. Ask to restrict further transfers and record the complaint reference and transaction ID. Report to NCCIA.",
+    "prevent": "Require a second person to confirm new beneficiaries using an established telephone number.",
+    "cta": "Discuss online financial fraud",
+    "scenario": "Changed invoice"
+  },
+  {
+    "name": "Harassment & blackmail",
+    "caption": "When a message becomes a threat",
+    "sections": [
+      "21",
+      "24",
+      "24A"
+    ],
+    "audience": [
+      "Everyone",
+      "Women",
+      "Students"
+    ],
+    "intro": "A demand for money, more images or continued contact may be an attempt to control you. You can seek help without first proving who controls the account. You are entitled to support even if you previously trusted the sender.",
+    "types": "Cyberstalking can involve repeated contact after a clear refusal, surveillance or harmful distribution of images. Other concerns include bullying, sexual harassment, sextortion, threats to release intimate material, manipulated photographs, explicit deepfakes and publication of private addresses to intimidate someone. Each raises different questions about consent, intent and harm.",
+    "case": "A student in Multan receives a demand for payment from a new profile claiming to hold private photos. The threat itself matters. Record the demand and account link without circulating the images. A lawyer can help separate immediate safety, removal and criminal reporting options.",
+    "sign": "Contact resumes from new accounts, a deadline is imposed or the sender knows your location.",
+    "act": "Move somewhere safe. Call 15 if in immediate danger. Do not pay or send further material. Preserve safe records before blocking and reporting through the platform and NCCIA.",
+    "prevent": "Limit public location details and ask a trusted person to help manage reports. You need not keep engaging to gather more proof.",
+    "cta": "Seek confidential legal guidance",
+    "scenario": "Threatening profile"
+  },
+  {
+    "name": "Hacking & account access",
+    "caption": "Who else can see your inbox?",
+    "sections": [
+      "3",
+      "4",
+      "5",
+      "19"
+    ],
+    "audience": [
+      "Everyone",
+      "Students",
+      "Software houses",
+      "Businesses"
+    ],
+    "intro": "The first sign of an account takeover may come from a friend. A request for money sent from your WhatsApp account can reach dozens of contacts before you discover that another device is linked.",
+    "types": "Unauthorised access may affect Facebook, Instagram, WhatsApp, email, phones, websites, servers, databases, cloud storage, CCTV, Wi-Fi and office networks. Credential theft and unauthorised remote access can expose multiple accounts. Website defacement may also involve interference with data.",
+    "case": "An Islamabad designer discovers new forwarding rules after a client receives an unfamiliar invoice. Retain the alert and rule details. A support provider may have had limited permissions, so compare its written authority with the activity. Seek advice if customer correspondence was exposed.",
+    "sign": "Unknown devices, recovery details you did not change or security notices that disappear from the inbox.",
+    "act": "From a trusted device, secure your recovery email, use the provider’s official recovery flow, revoke unfamiliar sessions and warn contacts separately. Save the case number.",
+    "prevent": "Use unique passwords, multifactor authentication and regular reviews of linked devices and recovery methods.",
+    "cta": "Check account protection steps",
+    "scenario": "Missing emails"
+  },
+  {
+    "name": "Identity theft & impersonation",
+    "caption": "A familiar name on an unfamiliar account",
+    "sections": [
+      "16",
+      "17",
+      "18",
+      "26"
+    ],
+    "audience": [
+      "Everyone",
+      "Women",
+      "Overseas Pakistanis",
+      "Financial institutions"
+    ],
+    "intro": "A familiar profile picture is easy to copy. The useful question is whether the person behind a request can be reached through a channel that you already trust.",
+    "types": "Examples include CNIC and biometric misuse, fraudulent SIM replacement, unauthorised SIM issuance, fake professional or government accounts, cloned WhatsApp business profiles, misuse of electronic signatures and synthetic voices. A disputed SIM replacement and a device identifier alteration raise different legal issues.",
+    "case": "An overseas Pakistani receives a call about a loan in her name after her Pakistani number loses service. Ask the operator for a complaint reference and the lender for its dispute procedure. Match the loss of service to the application time. Obtain advice promptly if a debt is attributed to you.",
+    "sign": "Sudden loss of service, unfamiliar credit requests or contacts receiving messages from a second number.",
+    "act": "Contact the mobile operator and affected financial providers independently. Preserve the profile URL, call time, alerts and references. Report suspected identity misuse.",
+    "prevent": "Share identity documents only for a verified purpose through an appropriate channel. Ask who will retain them and for how long.",
+    "cta": "Discuss identity misuse",
+    "scenario": "Disputed loan"
+  },
+  {
+    "name": "Data theft & privacy",
+    "caption": "Where did the customer list go?",
+    "sections": [
+      "4",
+      "16",
+      "19"
+    ],
+    "audience": [
+      "Businesses",
+      "Software houses",
+      "Call centres",
+      "Financial institutions"
+    ],
+    "intro": "Access to a file at work does not necessarily include permission to export it. Start with the purpose for which access was granted and establish which information actually left the organisation.",
+    "types": "Customer lists, employee records, medical files, bank details and trade secrets may be copied, intercepted, disclosed or sold. Unauthorised surveillance can involve different conduct from disclosure by a person who originally received the material legitimately.",
+    "case": "A former employee exports a clinic appointment list before leaving. The export log identifies an account but cannot by itself establish who operated it. Compare the job description, permissions, device assignment and surrounding messages. Counsel should assess confidentiality obligations and any sector-specific notice duties.",
+    "sign": "Bulk downloads outside a normal role, unexpected sharing links or clients receiving unusually well-informed approaches.",
+    "act": "Restrict exposed links, preserve access records and involve an authorised incident lead. Record the affected dates, categories of information and recipients without creating more uncontrolled copies.",
+    "prevent": "Limit privileges, review exports and remove unnecessary access when staff change roles. Agree retention and disposal procedures with suppliers.",
+    "cta": "Request data breach guidance",
+    "scenario": "Clinic data export"
+  },
+  {
+    "name": "Social media & reputation",
+    "caption": "Where criticism ends and harm begins",
+    "sections": [
+      "20",
+      "11",
+      "26A",
+      "9"
+    ],
+    "audience": [
+      "Everyone",
+      "Women",
+      "Students",
+      "Businesses"
+    ],
+    "intro": "Start with the exact words, their audience and the surrounding conversation. A customer describing a disappointing experience is making a different claim from someone presenting a fabricated criminal allegation as established fact.",
+    "types": "Distinguish criticism, opinion, recognisable satire and honest mistakes from knowingly false allegations, threats, sectarian incitement, glorification of terrorism, manipulated evidence or fraudulent advertising. The label “propaganda” does not establish an offence. Section 26A requires a specific connection to likely public fear, panic, disorder or unrest.",
+    "case": "A reviewer calls a shop unreliable. Another account posts a counterfeit closure order and urges residents to flee the neighbourhood. Compare the source, the author’s knowledge, the likely public effect and the form of publication before considering separate remedies. Seek advice before accusing either author publicly.",
+    "sign": "An official-looking image without a source, altered dates or pressure to repost immediately.",
+    "act": "Keep the entire thread, URL, time, corrections and audience settings. Verify with the named institution. Consider a factual correction or a platform report.",
+    "prevent": "Separate verifiable facts from opinion and retain supporting records. Articles 19 and 19A protect expression and access to information subject to constitutional limits.",
+    "cta": "Explore expression and legal remedies",
+    "scenario": "False closure order"
+  },
+  {
+    "name": "Call centres & BPOs",
+    "caption": "What did the campaign actually promise?",
+    "sections": [
+      "14",
+      "16",
+      "25",
+      "26"
+    ],
+    "audience": [
+      "Call centres",
+      "Businesses",
+      "Software houses"
+    ],
+    "intro": "A lawful outsourcing business can encounter risk when an overseas client changes its script, caller identity or payment route. Review what agents actually say, who supplied the data and where the money goes.",
+    "types": "Warning patterns include fake technical support, bank or government impersonation, insurance and healthcare misrepresentations, refund schemes, dubious lead generation, list trading, spoofed caller identities, deceptive telemarketing, remote access demands, fraudulent collections, cross-border payment diversion and money mule networks.",
+    "case": "An agent is told to introduce herself as an officer of a foreign agency. The approved script identifies a private contractor. Check who changed the instructions, what managers authorised and what the agent knew. Preserve training records, lawful recordings, shifts and payment trails. Job title alone cannot resolve personal responsibility.",
+    "sign": "The client refuses to identify the end customer, requests a personal collection account or discourages written approvals.",
+    "act": "Escalate the disputed instruction, preserve the current and previous campaign versions and seek advice on responding to any notice. Never coach staff to give a common account.",
+    "prevent": "Verify client identity, written authority, applicable registration and telecom requirements, destination-country rules, contact permissions, opt-outs, data handling and settlement accounts before launch. Recheck each material change.",
+    "cta": "Request a BPO compliance review",
+    "scenario": "Changed script"
+  },
+  {
+    "name": "AI & deepfake fraud",
+    "caption": "When a voice sounds exactly right",
+    "sections": [
+      "13",
+      "14",
+      "16",
+      "21"
+    ],
+    "audience": [
+      "Everyone",
+      "Students",
+      "Businesses",
+      "Overseas Pakistanis"
+    ],
+    "intro": "A voice recording can be genuine, selectively edited or synthetically generated. Establish what the recording was used to persuade someone to do. A convincing imitation does not identify its creator.",
+    "types": "Examples include cloned voices, fabricated endorsements, AI-assisted phishing, synthetic applicants, forged papers, deceptive chatbots, impersonation, deepfake blackmail and altered recordings tendered as evidence. The applicable offence depends on the underlying conduct and purpose.",
+    "case": "A family receives a distressed voice note apparently from a relative abroad. Before sending money, they call a known number and learn he is safe. Preserve the original message, demand and payment destination. If authenticity is disputed, ask counsel about independent forensic examination.",
+    "sign": "No opportunity to call back, instructions to keep the request secret or a demand for an unusual payment method.",
+    "act": "Pause the transaction. Confirm safety through another person. Keep the original file and surrounding conversation where lawful. Avoid uploading sensitive media to public detection services.",
+    "prevent": "Agree a family verification routine. Businesses should require independent approval even when an instruction appears to come from a director.",
+    "cta": "Discuss AI impersonation",
+    "scenario": "Cloned voice"
+  },
+  {
+    "name": "Corporate & white-collar crime",
+    "caption": "The missing step in a payment approval",
+    "sections": [
+      "3",
+      "4",
+      "13",
+      "14"
+    ],
+    "audience": [
+      "Businesses",
+      "Financial institutions",
+      "Software houses"
+    ],
+    "intro": "A valid login can conceal a serious control failure. Reconstruct who could request, approve, execute and reconcile a transaction before assigning individual responsibility.",
+    "types": "Digital accounting fraud, invoice substitution, payroll manipulation, embezzlement, altered records, procurement fraud, unauthorised ERP or CRM activity and merchant deception can overlap. Corporate espionage, software piracy, IP theft, digital laundering and securities fraud may also require separate regulatory analysis.",
+    "case": "A Faisalabad manufacturer finds salary payments going to a new account. A shared administrator login appears in the audit history. Compare payroll approvals, change requests, duty rosters and bank instructions. Independent legal advice may be needed where the interests of staff and management differ.",
+    "sign": "One person controls both vendor creation and settlement, or supporting records change after month-end.",
+    "act": "Stop pending suspect payments through authorised channels. Protect audit logs, board instructions, supplier communications and original ledgers. Restrict the internal investigation to authorised personnel.",
+    "prevent": "Separate duties, require independent reconciliation and periodically review dormant accounts. Test the escalation route for concerns about senior staff.",
+    "cta": "Request a corporate risk review",
+    "scenario": "Diverted salaries"
+  },
+  {
+    "name": "Malware & ransomware",
+    "caption": "When a business loses access overnight",
+    "sections": [
+      "5",
+      "15",
+      "23"
+    ],
+    "audience": [
+      "Businesses",
+      "Software houses",
+      "Financial institutions"
+    ],
+    "intro": "A failed application may reflect a routine outage or a deliberate attack. The first decision is how to protect people and essential operations while keeping reliable records for the response team.",
+    "types": "Viruses attach to files, worms spread between systems and trojans disguise harmful software. Spyware and keyloggers may capture information. Ransomware restricts access. Botnets can disrupt availability through denial-of-service traffic. Cryptojacking misuses computing resources. Data destruction may persist after service returns.",
+    "case": "A distributor opens its warehouse to find unreadable records and a ransom note. The note does not prove what information was copied. Record the time, affected services and staff observations. Involve incident specialists and counsel before drawing conclusions about disclosure or contractual liability.",
+    "sign": "Unexpected file changes, simultaneous lockouts, abnormal resource use or a demand for payment.",
+    "act": "Activate the incident plan. Ask trained staff to contain affected systems safely, preserve logs and protect backups. Avoid wiping machines or reconnecting suspect equipment during assessment.",
+    "prevent": "Maintain tested recovery copies, an offline contact list and a manual continuity process. Rehearse recovery with the people who run critical operations.",
+    "cta": "Open the incident checklist",
+    "scenario": "Ransom note"
+  },
+  {
+    "name": "Child online safety",
+    "caption": "Make it safe for a child to speak",
+    "sections": [
+      "22",
+      "22A",
+      "22B",
+      "22C",
+      "24A"
+    ],
+    "audience": [
+      "Children and parents",
+      "Students"
+    ],
+    "intro": "Start with a simple reassurance. “You did the right thing by telling me. We will work through this together.” A calm response can help a child explain an urgent danger without feeling responsible for another person’s behaviour.",
+    "types": "Grooming may involve secrecy, gifts or gradual isolation. Other risks include sexual solicitation, exploitation, abuse material, coercion, bullying and enticement into unsafe meetings. Digital communication can also facilitate trafficking, kidnapping or abduction.",
+    "case": "A child tells a parent that an online gaming contact has arranged a meeting outside school. Focus on immediate protection and alert a trusted safeguarding contact. Record the username, date and planned location. Avoid conducting a confrontation or repeatedly questioning the child.",
+    "sign": "An older contact insists on secrecy, moves a conversation to another app or threatens consequences for telling a parent.",
+    "act": "Prevent an unsafe meeting. Call 15 for imminent danger and contact NCCIA. Do not download, screenshot, store or forward sexual material involving a child. Seek official handling instructions.",
+    "prevent": "Choose trusted adults together, review privacy controls and practise how to leave a frightening conversation. Seek safeguarding or legal help when the child’s safety or privacy is at risk.",
+    "cta": "View child protection resources",
+    "scenario": "Unsafe meeting"
+  },
+  {
+    "name": "Cyberterrorism & infrastructure",
+    "caption": "What turns disruption into a national threat?",
+    "sections": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "audience": [
+      "Everyone",
+      "Financial institutions",
+      "Businesses"
+    ],
+    "intro": "A major outage can be frightening. Its scale alone does not establish cyberterrorism. Investigators must examine the relevant system, the underlying conduct and the particular purpose required by law.",
+    "types": "Risks include attacks on designated critical systems, intrusion into government databases, unlawful acquisition of sensitive information, espionage, disruption to banking, energy or telecommunications, online terrorist recruitment, funding, planning and glorification.",
+    "case": "During an outage, a message claims responsibility and asks residents to circulate a purported internal diagram. A witness can report the original source and time without sharing the diagram. Attribution requires investigation. Operators should involve their authorised response and legal teams.",
+    "sign": "Unverified claims of responsibility, coercive demands or requests for restricted records.",
+    "act": "Use official reporting channels. Contact emergency services for immediate danger. Avoid visiting suspect links or probing systems. Retain a safe reference to the public message.",
+    "prevent": "Know the escalation route for your organisation and follow verified public safety notices. Keep restricted operational details within authorised channels.",
+    "cta": "Access official reporting channels",
+    "scenario": "Outage rumour"
+  }
+]

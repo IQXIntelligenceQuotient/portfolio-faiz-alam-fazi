@@ -1,4 +1,5 @@
 import React from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import FeaturedReviews from '../components/reviews/FeaturedReviews.jsx';
 import {
@@ -24,6 +25,8 @@ const fadeUp = {
 };
 
 export default function Contact() {
+  const [params] = useSearchParams();
+  const cybercrime = params.get('topic') === 'cybercrime';
 
   const professionalDisclaimer =
     "Client routing, consultation allocation, and any appearance or advisory role remain subject to availability, conflict checks, document review, forum requirements, and written engagement scope.";
@@ -243,6 +246,7 @@ const description = "Whether you need legal assistance, strategic advice, or con
                 <textarea
                   id="contact-message"
                   name="message"
+                  defaultValue={cybercrime ? 'I would like to arrange a cybercrime law consultation.' : ''}
                   rows={5}
                   placeholder="Write your message here..."
                   required

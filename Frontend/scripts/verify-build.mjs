@@ -30,3 +30,4 @@ console.log(`Verified ${routes.length} static routes, JSON-LD and ${checked} loc
 const manifest=JSON.parse(await fs.readFile('dist/site.webmanifest','utf8'));
 assert.equal(manifest.start_url,siteBase);
 if(new URL(siteUrl).hostname.endsWith('.github.io'))assert.equal(await fs.stat('dist/CNAME').catch(()=>null),null);
+await import('./verify-guide.mjs');
